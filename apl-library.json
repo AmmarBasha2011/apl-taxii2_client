@@ -1,0 +1,20 @@
+{
+  "name": "taxii2_client",
+  "package": "taxii2-client",
+  "version": "1.0.0",
+  "title": "مكتبة taxii2_client — مكتبة taxii2client للغة APL للغة APL",
+  "description": "مكتبة taxii2client للغة APL. كلمات عربية للغة APL تلف حزمة taxii2client.",
+  "entry": "taxii2_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "taxii2-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "taxii2_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-taxii2_client"
+}
